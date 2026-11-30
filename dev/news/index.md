@@ -2,6 +2,7 @@
 
 ## roxygen2 (development version)
 
+- Fix for change in upcoming R-devel release.
 - Package documentation now shows RORs as plain text rather than links,
   since ror.org’s rate limiting frequently caused `R CMD check` URL
   checks to fail

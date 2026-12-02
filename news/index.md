@@ -1,5 +1,20 @@
 # Changelog
 
+## roxygen2 8.1.2
+
+CRAN release: 2026-12-01
+
+- Fix for change in upcoming R-devel release.
+- Package documentation now shows RORs as plain text rather than links,
+  since ror.org’s rate limiting frequently caused `R CMD check` URL
+  checks to fail
+  ([\#1933](https://github.com/r-lib/roxygen2/issues/1933)).
+- [`roxygenize()`](https://roxygen2.r-lib.org/reference/roxygenize.md)
+  can now use a roclet defined in the package being documented,
+  e.g. `roclets = "mypkg::my_roclet"` when documenting mypkg, without
+  mypkg needing to be installed. Roclets are now found after the package
+  code is loaded.
+
 ## roxygen2 8.1.1
 
 CRAN release: 2026-10-08

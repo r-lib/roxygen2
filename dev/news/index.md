@@ -2,6 +2,10 @@
 
 ## roxygen2 (development version)
 
+## roxygen2 8.1.2
+
+CRAN release: 2026-12-01
+
 - Fix for change in upcoming R-devel release.
 - Package documentation now shows RORs as plain text rather than links,
   since ror.org’s rate limiting frequently caused `R CMD check` URL
